@@ -209,7 +209,7 @@
     "remark-code-titles": "^0.1.2",
     "rollup": "^4.37.0",
     "sass": "^1.86.0",
-    "undici": "^7.5.0",
+    "undici": "^7.18.2",
     "unified": "^11.0.5",
     "vitest": "^3.0.9"
   },
