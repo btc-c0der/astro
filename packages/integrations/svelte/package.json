@@ -42,7 +42,7 @@
   "devDependencies": {
     "astro": "workspace:*",
     "astro-scripts": "workspace:*",
-    "svelte": "^5.28.2"
+    "svelte": "^5.51.5"
   },
   "peerDependencies": {
     "astro": "^5.0.0",
